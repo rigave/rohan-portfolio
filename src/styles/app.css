@@ -1287,6 +1287,7 @@ html.dialog-open {
   position: relative;
   display: grid;
   grid-template-columns: minmax(0, 1.04fr) minmax(0, 0.96fr);
+  grid-template-rows: minmax(0, 1fr);
   max-height: min(90svh, 840px);
   background: var(--color-paper);
   border: var(--border-width) solid var(--color-rule);
@@ -1303,7 +1304,7 @@ html.dialog-open {
 .project-dialog__art {
   --art-pad: var(--space-2xl);
   position: relative;
-  height: clamp(420px, 52svh, 560px);
+  height: min(clamp(420px, 52svh, 560px), 80svh);
   background: var(--color-paper-2);
   overflow: hidden;
 }
@@ -1353,8 +1354,10 @@ html.dialog-open {
   display: flex;
   flex-direction: column;
   gap: var(--space-md);
+  min-height: 0;
   padding: var(--space-2xl);
   overflow-y: auto;
+  overscroll-behavior: contain;
 }
 
 .project-dialog__body h2 {
@@ -1442,8 +1445,10 @@ html.dialog-open {
 }
 
 .schedule-dialog__body {
+  min-height: 0;
   padding: var(--space-2xl);
   overflow-y: auto;
+  overscroll-behavior: contain;
 }
 
 .schedule-dialog__head {
@@ -1622,8 +1627,10 @@ html.dialog-open {
 }
 
 .certificates-dialog__body {
+  min-height: 0;
   padding: var(--space-2xl);
   overflow-y: auto;
+  overscroll-behavior: contain;
 }
 
 .certificates-dialog__head {
