@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#dcd4f7" />
+    <meta
+      name="description"
+      content="Portfolio of Rohan B. Igave — graphic designer, UI/UX specialist and full stack developer in Mumbai, creating visual identities, digital interfaces, motion and web applications."
+    />
+    <meta property="og:title" content="Rohan B. Igave · Graphic Designer, UI/UX Specialist &amp; Full Stack Developer" />
+    <meta
+      property="og:description"
+      content="Visual experiences that communicate: branding, UI/UX, video, web and app development from Mumbai."
+    />
+    <meta property="og:type" content="website" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <title>Rohan B. Igave · Graphic Designer, UI/UX Specialist &amp; Full Stack Developer</title>
+    <script>
+      (function () {
+        var root = document.documentElement;
+        root.classList.add("js");
+        try {
+          var saved = localStorage.getItem("rohan-theme");
+          var dark = window.matchMedia("(prefers-color-scheme: dark)").matches;
+          root.dataset.theme = saved || (dark ? "dark" : "light");
+        } catch (error) {
+          root.dataset.theme = "light";
+        }
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

@@ -1,0 +1,212 @@
+/* Hallmark · prefab tokens rewritten for the Rohan Igave portfolio · v2.0.0 */
+:root {
+  color-scheme: light;
+
+  /* spacing */
+  --space-0: 0px;
+  --space-3xs: 2px;
+  --space-2xs: 4px;
+  --space-xs: 8px;
+  --space-sm: 12px;
+  --space-md: 16px;
+  --space-lg: 24px;
+  --space-xl: 32px;
+  --space-2xl: 40px;
+  --space-3xl: 48px;
+  --space-4xl: 64px;
+  --space-5xl: 80px;
+  --space-6xl: 96px;
+  --space-7xl: 112px;
+  --space-8xl: 128px;
+  --space-9xl: 144px;
+
+  /* type scale */
+  --text-2xs: 0.75rem;
+  --text-xs: 0.8125rem;
+  --text-sm: 0.875rem;
+  --text-md: 1rem;
+  --text-lg: 1.125rem;
+  --text-xl: 1.25rem;
+  --text-2xl: 1.5rem;
+  --text-title: clamp(1.3rem, 0.55vw + 1.08rem, 1.65rem);
+  --text-lead: clamp(1.125rem, 0.32vw + 1rem, 1.35rem);
+  --text-statement: clamp(1.5rem, 1vw + 1.15rem, 2rem);
+  --text-section: clamp(2.3rem, 2.7vw + 1rem, 3.5rem);
+  --text-display-s: clamp(2.6rem, 2.9vw + 1rem, 4rem);
+  --text-display: clamp(3.3rem, 4.3vw + 1.4rem, 5.5rem);
+  --text-hero-greeting: clamp(1.7rem, 1.8vw + 0.9rem, 3rem);
+  --text-specimen: clamp(4.5rem, 9.5vw, 11rem);
+
+  /* motion */
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in: cubic-bezier(0.7, 0, 0.84, 0);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --dur-micro: 120ms;
+  --dur-short: 220ms;
+  --dur-long: 420ms;
+
+  /* layout */
+  --container: 1440px;
+  --shell-max: 1720px;
+  --gutter: 64px;
+  --gap-columns: 32px;
+  --shell-top: 16px;
+  --shell-inline: 16px;
+  --header-height: 80px;
+  --sticky-top: 12px;
+  --section-pad-s: 80px;
+  --section-pad: 112px;
+  --section-pad-l: 136px;
+  --scroll-offset: 104px;
+
+  /* z scale */
+  --z-base: 1;
+  --z-raised: 10;
+  --z-dropdown: 100;
+  --z-sticky: 200;
+  --z-sticky-nav: 300;
+  --z-modal: 400;
+  --z-toast: 500;
+  --z-tooltip: 600;
+
+  /* typefaces: Outfit 700 display, Plus Jakarta Sans 400 / 600 body */
+  --font-display: "Outfit Variable", "Outfit", "Trebuchet MS", sans-serif;
+  --font-body: "Plus Jakarta Sans Variable", "Plus Jakarta Sans", "Segoe UI", sans-serif;
+  --font-outlier: var(--font-body);
+  --tracking-display: -0.035em;
+  --tracking-heading: -0.025em;
+
+  /* radii */
+  --radius-shell: 40px;
+  --radius-panel: calc(var(--radius-shell) - var(--space-md));
+  --radius-card: 28px;
+  --radius-inner: 16px;
+  --radius-field: 16px;
+  --radius-chip: 999px;
+  --radius-pill: 999px;
+  --radius-round: 50%;
+
+  /* controls */
+  --control-sm: 44px;
+  --control-md: 52px;
+  --border-width: 1px;
+  --border-width-strong: 1.5px;
+  --rule-hair: 1px;
+
+  /* fixed brand palette — supplied swatches, constant across themes */
+  --brand-indigo: #7161ef;
+  --brand-indigo-deep: #5a48e3;
+  --brand-lavender: #957fef;
+  --brand-yellow: #ffe74c;
+  --brand-paper: #f7f5fb;
+  --brand-charcoal: #312f2f;
+  --brand-ink: #1e1c24;
+  --brand-white: #ffffff;
+  --brand-black: #050507;
+  --brand-lavender-ink: #221d33;
+
+  /* colour · light · off-white ground, indigo signal, lavender and butter fields, charcoal ink */
+  --color-backdrop: #dcd4f7;
+  --color-paper: #f7f5fb;
+  --color-paper-2: #efebf8;
+  --color-paper-3: #e4def4;
+  --color-lilac: #e4ddfb;
+  --color-butter: #fff4c2;
+  --color-ink: #312f2f;
+  --color-ink-2: #4b4756;
+  --color-muted: #67627a;
+  --color-rule: #dfdaec;
+  --color-rule-strong: #c2badd;
+  --color-accent: #7161ef;
+  --color-accent-strong: #5a48e3;
+  --color-accent-ink: #ffffff;
+  --color-accent-text: #5442d8;
+  --color-accent-soft: #e6e1fc;
+  --color-focus: #5442d8;
+  --color-deep: #312f2f;
+  --color-deep-2: #1e1c24;
+  --color-on-deep: #f7f5fb;
+  --color-on-deep-2: #cfc7e2;
+  --color-on-deep-rule: rgb(247 245 251 / 0.18);
+  --color-error: #c2274a;
+  --color-success: #1f7a4d;
+  --color-overlay: rgb(18 14 30 / 0.62);
+  --color-mask: #000000;
+  --color-shadow-soft: rgb(30 24 60 / 0.08);
+  --color-shadow-deep: rgb(30 24 60 / 0.2);
+  --color-shadow-ink-btn: rgb(30 28 36 / 0.7);
+  --color-shadow-ink-soft: rgb(30 28 36 / 0.2);
+  --color-shadow-ink-mid: rgb(30 28 36 / 0.22);
+  --color-shadow-ink-strong: rgb(30 28 36 / 0.55);
+  --color-shadow-ink-deep: rgb(30 28 36 / 0.62);
+  --color-fill-on-charcoal: rgb(247 245 251 / 0.12);
+
+  /* surfaces and depth */
+  --shadow-nav: 0 2px 10px -4px var(--color-shadow-soft);
+  --shadow-card: 0 1px 2px var(--color-shadow-soft), 0 14px 34px -22px var(--color-shadow-deep);
+  --shadow-card-hover: 0 2px 4px var(--color-shadow-soft), 0 24px 46px -22px var(--color-shadow-deep);
+  --shadow-dialog: 0 30px 80px -30px var(--color-shadow-deep);
+  --ring-card: inset 0 0 0 0 transparent;
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --color-backdrop: #0f0d16;
+  --color-paper: #1a1724;
+  --color-paper-2: #221e30;
+  --color-paper-3: #2b263c;
+  --color-lilac: #24203a;
+  --color-butter: #2c2818;
+  --color-ink: #f4f1fa;
+  --color-ink-2: #d3cce6;
+  --color-muted: #a79fc0;
+  --color-rule: #3a3450;
+  --color-rule-strong: #4e4768;
+  --color-accent: #9c8ff7;
+  --color-accent-strong: #b2a7ff;
+  --color-accent-ink: #14121f;
+  --color-accent-text: #b7acff;
+  --color-accent-soft: #2d2850;
+  --color-focus: #c9bcff;
+  --color-error: #ff8fa3;
+  --color-success: #7fe0a8;
+  --color-overlay: rgb(6 4 12 / 0.72);
+  --color-shadow-soft: rgb(4 2 10 / 0.4);
+  --color-shadow-deep: rgb(4 2 10 / 0.55);
+  --shadow-nav: none;
+  --shadow-card: inset 0 0 0 1px var(--color-rule);
+  --shadow-card-hover: inset 0 0 0 1px var(--color-rule-strong);
+  --shadow-dialog: inset 0 0 0 1px var(--color-rule-strong);
+}
+
+@media (max-width: 60rem) {
+  :root {
+    --gutter: 28px;
+    --gap-columns: 24px;
+    --shell-top: 12px;
+    --shell-inline: 12px;
+    --section-pad-s: 64px;
+    --section-pad: 80px;
+    --section-pad-l: 96px;
+    --radius-shell: 32px;
+    --radius-card: 24px;
+    --radius-inner: 14px;
+    --scroll-offset: 92px;
+  }
+}
+
+@media (max-width: 40rem) {
+  :root {
+    --gutter: 20px;
+    --gap-columns: 16px;
+    --shell-top: 8px;
+    --shell-inline: 8px;
+    --section-pad-s: 56px;
+    --section-pad: 72px;
+    --section-pad-l: 80px;
+    --radius-shell: 26px;
+    --radius-card: 22px;
+    --radius-inner: 14px;
+    --shadow-nav: 0 1px 4px var(--color-shadow-soft);
+  }
+}

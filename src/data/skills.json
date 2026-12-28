@@ -1,0 +1,56 @@
+[
+  {
+    "id": "graphic",
+    "title": "Graphic Design",
+    "level": "Advanced",
+    "tools": ["Photoshop", "Illustrator", "CorelDRAW"],
+    "focus": ["Typography & color theory", "Visual hierarchy & contrast"],
+    "icon": "palette",
+    "tone": "charcoal"
+  },
+  {
+    "id": "uiux",
+    "title": "UI/UX Design",
+    "level": "Advanced",
+    "tools": ["Figma", "Adobe XD"],
+    "focus": ["User research & prototyping", "Design systems & component libraries"],
+    "icon": "pen",
+    "tone": "lavender"
+  },
+  {
+    "id": "video",
+    "title": "Video Editing",
+    "level": "Intermediate",
+    "tools": ["After Effects", "Premiere Pro"],
+    "focus": ["Motion graphics & B-roll", "VFX"],
+    "icon": "clapperboard",
+    "tone": "yellow"
+  },
+  {
+    "id": "web",
+    "title": "Web Development",
+    "level": "Advanced",
+    "tools": ["HTML", "CSS", "JavaScript", "React", "Next.js", "Node.js"],
+    "focus": ["Responsive design & performance optimization"],
+    "icon": "code",
+    "tone": "paper"
+  },
+  {
+    "id": "app",
+    "title": "App Development",
+    "level": "Intermediate",
+    "tools": ["React Native"],
+    "focus": ["Cross-platform mobile applications"],
+    "icon": "smartphone",
+    "tone": "butter"
+  },
+  {
+    "id": "ai",
+    "title": "AI Tools",
+    "level": "Advanced",
+    "tools": ["ChatGPT", "Claude", "Agentic AI workflows"],
+    "focus": ["AI-assisted design and content creation"],
+    "icon": "sparkles",
+    "tone": "plain"
+  }
+]

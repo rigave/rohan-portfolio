@@ -1,0 +1,104 @@
+{
+  "profile": {
+    "name": "Rohan B. Igave",
+    "firstName": "Rohan",
+    "title": "Graphic Designer | UI/UX Specialist | Full Stack Developer",
+    "role": "Senior graphic designer, UI/UX specialist & full stack developer",
+    "email": "rigave200@gmail.com",
+    "phone": "+91 93266 73110",
+    "location": "Mumbai, Maharashtra, India",
+    "shortLocation": "Mumbai, India",
+    "education": "10th Pass",
+    "school": "Navjeevan Vidyamandir",
+    "schoolYear": "2010",
+    "birthdate": "1996-02-05",
+    "gender": "Male",
+    "languages": [
+      "Marathi",
+      "English",
+      "Hindi"
+    ],
+    "experience": "5+",
+    "availability": "Open for new projects"
+  },
+  "experience": [
+    {
+      "role": "Senior Graphic Designer",
+      "company": "Unique Digital",
+      "period": "Nov 2024 – Present",
+      "summary": "Lead design and delivery for 50+ client campaigns, including wall branding, store branding, festive leaflets and glow sign boards for Daikin and Aditya Birla Capital. Take client briefs, manage reviews and deliver final artwork, and mentor junior designers."
+    },
+    {
+      "role": "Co-Founder",
+      "company": "Lakshit Ad Vision",
+      "period": "Jun 2021 – Nov 2024",
+      "summary": "Co-founded the studio and led a team delivering 55+ creative projects across design, video editing, social campaigns and web development, streamlining workflows to cut turnaround time by 30%."
+    }
+  ],
+  "courses": [
+    {
+      "name": "The Web Developer Bootcamp 2026",
+      "shortName": "Web Developer Bootcamp 2026",
+      "platform": "Udemy",
+      "date": "Dec 28, 2026",
+      "hours": 74,
+      "credentialId": "UC-364e5898-8739-4bea-8aeb-e436badea76f",
+      "url": "https://ude.my/UC-364e5898-8739-4bea-8aeb-e436badea76f",
+      "image": "/certificates/web-developer-bootcamp-2026.jpg"
+    },
+    {
+      "name": "Adobe Illustrator CC - Advanced Training Course",
+      "shortName": "Illustrator CC Advanced",
+      "platform": "Udemy",
+      "date": "Mar 6, 2025",
+      "hours": 10,
+      "credentialId": "UC-49186ab2-de5a-4077-a154-3af074ccc54c",
+      "url": "https://ude.my/UC-49186ab2-de5a-4077-a154-3af074ccc54c",
+      "image": "/certificates/illustrator-cc-advanced.jpg"
+    },
+    {
+      "name": "Logo Design Mastery In Adobe Illustrator",
+      "shortName": "Logo Design Mastery",
+      "platform": "Udemy",
+      "date": "Jan 15, 2025",
+      "hours": 6,
+      "credentialId": "UC-3dc3a783-0b74-4ef5-82ca-cf3c1c8ed85d",
+      "url": "https://ude.my/UC-3dc3a783-0b74-4ef5-82ca-cf3c1c8ed85d",
+      "image": "/certificates/logo-design-mastery.jpg"
+    },
+    {
+      "name": "The Complete Adobe After Effects Bootcamp: Basic to Advanced",
+      "shortName": "After Effects Bootcamp",
+      "platform": "Udemy",
+      "date": "Sep 23, 2023",
+      "hours": 35,
+      "credentialId": "UC-a8bf3a1e-2663-48e9-9158-721cf9855c56",
+      "url": "https://ude.my/UC-a8bf3a1e-2663-48e9-9158-721cf9855c56",
+      "image": "/certificates/after-effects-bootcamp.jpg"
+    },
+    {
+      "name": "Graphic Design Masterclass - Learn GREAT Design",
+      "shortName": "Graphic Design Masterclass",
+      "platform": "Udemy",
+      "date": "Sep 12, 2022",
+      "hours": 28.5,
+      "credentialId": "UC-a81888cc-0455-4f01-a0dc-bf3c5378d078",
+      "url": "https://ude.my/UC-a81888cc-0455-4f01-a0dc-bf3c5378d078",
+      "image": "/certificates/graphic-design-masterclass.jpg"
+    }
+  ],
+  "socials": [
+    {
+      "label": "Instagram",
+      "href": "https://www.instagram.com/mgworld0037/"
+    },
+    {
+      "label": "Facebook",
+      "href": "https://www.facebook.com/profile.php?id=61587182135879"
+    },
+    {
+      "label": "Pinterest",
+      "href": "https://in.pinterest.com/rigave200/"
+    }
+  ]
+}
